@@ -1,0 +1,23 @@
+{
+  "audio": "data/raw/audio/ex5.wav",
+  "midi": "data/raw/midi/ex5.mid",
+  "alignment_json": "data/align/ex5.json",
+  "feature_type": "mel",
+  "sr": 16000,
+  "hop_length": 512,
+  "offset": 0.15000000000000036,
+  "scale": 1.0,
+  "features_shape": [
+    77,
+    80
+  ],
+  "labels_shape": [
+    77,
+    5
+  ],
+  "feature_kwargs": {
+    "n_mels": 80,
+    "n_fft": 2048,
+    "n_bins": 84
+  }
+}

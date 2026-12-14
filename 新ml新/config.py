@@ -1,0 +1,22 @@
+#!/usr/bin/env python3
+"""
+共享配置：确保 align / preprocess / train / infer 使用一致的参数。
+"""
+
+# 音频
+DEFAULT_SR = 16000
+DEFAULT_HOP_LENGTH = 512
+DEFAULT_BPM = 80
+
+# 特征
+DEFAULT_N_MELS = 80
+DEFAULT_N_FFT = 2048
+DEFAULT_FMIN = 30
+DEFAULT_FMAX = 8000
+DEFAULT_N_BINS = 84  # CQT
+DEFAULT_BINS_PER_OCTAVE = 12
+
+# 训练
+DEFAULT_SEGMENT_DURATION = 5.0  # 秒
+DEFAULT_BATCH_SIZE = 16
+DEFAULT_LR = 1e-3

@@ -1,0 +1,23 @@
+{
+  "audio": "data/raw/audio/ex17.wav",
+  "midi": "data/raw/midi/ex17.mid",
+  "alignment_json": "data/align/ex17.json",
+  "feature_type": "mel",
+  "sr": 16000,
+  "hop_length": 512,
+  "offset": 0.16999999999999993,
+  "scale": 1.0,
+  "features_shape": [
+    134,
+    80
+  ],
+  "labels_shape": [
+    134,
+    5
+  ],
+  "feature_kwargs": {
+    "n_mels": 80,
+    "n_fft": 2048,
+    "n_bins": 84
+  }
+}

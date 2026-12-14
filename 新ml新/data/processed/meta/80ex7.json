@@ -1,0 +1,27 @@
+{
+  "audio": "data/raw/audio/80ex7.wav",
+  "midi": "data/raw/midi/80ex7.mid",
+  "alignment_json": "data/align/80ex7.json",
+  "feature_type": "mel",
+  "sr": 16000,
+  "hop_length": 512,
+  "offset": 0.13999999999999968,
+  "scale": 1.0,
+  "features_shape": [
+    94,
+    80
+  ],
+  "frame_roll_shape": [
+    94,
+    88
+  ],
+  "onset_roll_shape": [
+    94,
+    88
+  ],
+  "feature_kwargs": {
+    "n_mels": 80,
+    "n_fft": 2048,
+    "n_bins": 84
+  }
+}
